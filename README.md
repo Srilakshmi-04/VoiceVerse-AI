@@ -328,3 +328,4 @@ step itself.
 This repository's source code is provided under the MIT License. Note that
 the XTTS-v2 **model weights** carry their own separate license — see
 [Licensing Note](#licensing-note-xtts-v2) above.
+# VoiceVerse-AI
