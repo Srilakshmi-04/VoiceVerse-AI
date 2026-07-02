@@ -1,0 +1,51 @@
+# ===========================================================
+# VoiceVerse AI — Python Dependencies (V1)
+# Target: Python 3.10, Windows 11 / Linux / macOS, CPU-only
+# ===========================================================
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Everything below is required for the ACTIVE V1 pipeline:
+#   upload -> extract audio -> transcribe -> translate -> clone voice -> merge video
+#
+# Optional, future-research-only dependencies are listed at the bottom,
+# commented out — see README.md "Dependency Notes" for why they are not
+# installed by default.
+
+# --- Frontend ---
+streamlit==1.37.1
+
+# --- Speech Recognition ---
+faster-whisper==1.0.3
+
+# --- Translation ---
+deep-translator==1.11.4
+
+# --- Voice Cloning (XTTS-v2) ---
+# `coqui-tts` is the actively maintained community fork of Coqui's original
+# `TTS` package (development on the original stopped after Coqui AI shut
+# down in 2024). It keeps the identical `TTS.api.TTS` interface and still
+# ships XTTS-v2, making it the most stable drop-in replacement. See README.
+coqui-tts==0.25.1
+
+# --- Video / Audio Processing ---
+moviepy==1.0.3          # Pinned to 1.x — the simple `moviepy.editor` API
+                        # used in this project was removed in moviepy 2.x.
+imageio-ffmpeg==0.5.1   # MoviePy FFmpeg integration helper
+static-ffmpeg==3.0        # Downloads platform FFmpeg (incl. macOS arm64)
+                        # when no system binary is available
+pydub==0.25.1
+soundfile==0.12.1
+
+# --- Core Numerical / ML Runtime ---
+numpy==1.26.4           # Pinned below 2.0 for compatibility with
+                        # torch / numba-based audio libraries.
+torch==2.2.2
+torchaudio==2.2.2
+
+# --- Research: Speaker Verification & Emotion Detection ---
+resemblyzer==0.1.4
+speechbrain==1.0.0
+librosa==0.10.2.post1
+huggingface-hub==0.23.4

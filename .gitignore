@@ -1,0 +1,49 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# Generated Outputs
+output/
+audio.wav
+translated_audio.wav
+translated_video.mp4
+
+# Uploaded Videos
+input/*.mp4
+input/*.mov
+input/*.avi
+input/*.mkv
+input/*.wav
+
+# AI Models
+models/
+wav2vec2_checkpoints/
+checkpoints/
+
+# Temporary Files
+*.tmp
+# Another virtual environment
+.venv/
+
+# FFmpeg binaries
+tools/ffmpeg
+tools/ffmpeg.zip
